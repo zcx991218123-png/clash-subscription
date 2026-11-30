@@ -1,0 +1,270 @@
+mixed-port: 7890
+allow-lan: false
+mode: "rule"
+log-level: "info"
+proxies:
+  - name: "xixixi 01"
+    type: "vless"
+    server: "aws-link42.777238.xyz"
+    port: 443
+    uuid: "708d484f-a8b4-4e86-a83b-637e4d41ed50"
+    udp: true
+    tls: true
+    servername: "iosapps.itunes.apple.com"
+    client-fingerprint: "safari"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "RZ2Is8CeMm3vkPaQRFvxnJY3s7Mw4sLDuECjMBM3xi0"
+      short-id: "da3e6ca8"
+  - name: "xixixi 02"
+    type: "vless"
+    server: "aws-link42.777238.xyz"
+    port: 443
+    uuid: "708d484f-a8b4-4e86-a83b-637e4d41ed50"
+    udp: true
+    tls: true
+    servername: "iosapps.itunes.apple.com"
+    client-fingerprint: "safari"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "RZ2Is8CeMm3vkPaQRFvxnJY3s7Mw4sLDuECjMBM3xi0"
+      short-id: "da3e6ca8"
+  - name: "xixixi 03"
+    type: "vless"
+    server: "aws-link42.777238.xyz"
+    port: 443
+    uuid: "708d484f-a8b4-4e86-a83b-637e4d41ed50"
+    udp: true
+    tls: true
+    servername: "iosapps.itunes.apple.com"
+    client-fingerprint: "safari"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "RZ2Is8CeMm3vkPaQRFvxnJY3s7Mw4sLDuECjMBM3xi0"
+      short-id: "da3e6ca8"
+  - name: "xixixi 04"
+    type: "vless"
+    server: "aws-link42.777238.xyz"
+    port: 443
+    uuid: "708d484f-a8b4-4e86-a83b-637e4d41ed50"
+    udp: true
+    tls: true
+    servername: "iosapps.itunes.apple.com"
+    client-fingerprint: "safari"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "RZ2Is8CeMm3vkPaQRFvxnJY3s7Mw4sLDuECjMBM3xi0"
+      short-id: "da3e6ca8"
+  - name: "xixixi 05"
+    type: "vless"
+    server: "aws-link44.777238.xyz"
+    port: 443
+    uuid: "708d484f-a8b4-4e86-a83b-637e4d41ed50"
+    udp: true
+    tls: true
+    servername: "iosapps.itunes.apple.com"
+    client-fingerprint: "safari"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "dNCF6GG0IhIPSkAAi242CbwYhhcU0myUbUtthPF7T3w"
+      short-id: "74cd35ed"
+  - name: "xixixi 06"
+    type: "vless"
+    server: "aws-link44.777238.xyz"
+    port: 443
+    uuid: "708d484f-a8b4-4e86-a83b-637e4d41ed50"
+    udp: true
+    tls: true
+    servername: "iosapps.itunes.apple.com"
+    client-fingerprint: "safari"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "dNCF6GG0IhIPSkAAi242CbwYhhcU0myUbUtthPF7T3w"
+      short-id: "74cd35ed"
+  - name: "xixixi 07"
+    type: "vless"
+    server: "aws-link46.777238.xyz"
+    port: 443
+    uuid: "708d484f-a8b4-4e86-a83b-637e4d41ed50"
+    udp: true
+    tls: true
+    servername: "fastcdn.hoyoverse.com"
+    client-fingerprint: "safari"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "GOW4AJ0lQWv0pYrr7n-9-41kqRIFLeTqIH4nZnDxFhk"
+      short-id: "1a5efc71"
+  - name: "xixixi 08"
+    type: "vless"
+    server: "aws-link46.777238.xyz"
+    port: 443
+    uuid: "708d484f-a8b4-4e86-a83b-637e4d41ed50"
+    udp: true
+    tls: true
+    servername: "fastcdn.hoyoverse.com"
+    client-fingerprint: "safari"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "GOW4AJ0lQWv0pYrr7n-9-41kqRIFLeTqIH4nZnDxFhk"
+      short-id: "1a5efc71"
+  - name: "xixixi 09"
+    type: "vless"
+    server: "cfyes.7770008.xyz"
+    port: 443
+    uuid: "708d484f-a8b4-4e86-a83b-637e4d41ed50"
+    udp: true
+    tls: true
+    servername: "lxy-sg1.7770008.xyz"
+    client-fingerprint: "safari"
+    network: "ws"
+    ws-opts:
+      path: "/liangxin/sg1"
+      headers:
+        Host: "lxy-sg1.7770008.xyz"
+  - name: "xixixi 10"
+    type: "vless"
+    server: "cfyes.7770008.xyz"
+    port: 443
+    uuid: "708d484f-a8b4-4e86-a83b-637e4d41ed50"
+    udp: true
+    tls: true
+    servername: "lxy-sg1.7770008.xyz"
+    client-fingerprint: "safari"
+    network: "ws"
+    ws-opts:
+      path: "/liangxin/sg1"
+      headers:
+        Host: "lxy-sg1.7770008.xyz"
+  - name: "xixixi 11"
+    type: "vless"
+    server: "aws-link52.777238.xyz"
+    port: 443
+    uuid: "708d484f-a8b4-4e86-a83b-637e4d41ed50"
+    udp: true
+    tls: true
+    servername: "download-porter.hoyoverse.com"
+    client-fingerprint: "safari"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "TWF7tXVtzcLZ64cs6T7Su4w9Y4aFqVdS9uO85Ik0iFY"
+      short-id: "3809b038"
+  - name: "xixixi 12"
+    type: "vless"
+    server: "aws-link52.777238.xyz"
+    port: 443
+    uuid: "708d484f-a8b4-4e86-a83b-637e4d41ed50"
+    udp: true
+    tls: true
+    servername: "download-porter.hoyoverse.com"
+    client-fingerprint: "safari"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "TWF7tXVtzcLZ64cs6T7Su4w9Y4aFqVdS9uO85Ik0iFY"
+      short-id: "3809b038"
+  - name: "xixixi 13"
+    type: "vless"
+    server: "aws-link54.777238.xyz"
+    port: 443
+    uuid: "708d484f-a8b4-4e86-a83b-637e4d41ed50"
+    udp: true
+    tls: true
+    servername: "download-porter.hoyoverse.com"
+    client-fingerprint: "safari"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "LIgzxcOF88Tx4UzXmo0b4ZofpzphO92AXe3OJDOCJlk"
+      short-id: "0beaf771"
+  - name: "xixixi 14"
+    type: "vless"
+    server: "aws-link54.777238.xyz"
+    port: 443
+    uuid: "708d484f-a8b4-4e86-a83b-637e4d41ed50"
+    udp: true
+    tls: true
+    servername: "download-porter.hoyoverse.com"
+    client-fingerprint: "safari"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "LIgzxcOF88Tx4UzXmo0b4ZofpzphO92AXe3OJDOCJlk"
+      short-id: "0beaf771"
+  - name: "xixixi 15"
+    type: "vless"
+    server: "cfyes.777078.xyz"
+    port: 443
+    uuid: "708d484f-a8b4-4e86-a83b-637e4d41ed50"
+    udp: true
+    tls: true
+    servername: "lxy_us1.7770008.xyz"
+    client-fingerprint: "safari"
+    network: "ws"
+    ws-opts:
+      path: "/liangxin/us"
+      headers:
+        Host: "lxy-us1.7770008.xyz"
+  - name: "xixixi 16"
+    type: "vless"
+    server: "cfyes.777078.xyz"
+    port: 443
+    uuid: "708d484f-a8b4-4e86-a83b-637e4d41ed50"
+    udp: true
+    tls: true
+    servername: "lxy_us1.7770008.xyz"
+    client-fingerprint: "safari"
+    network: "ws"
+    ws-opts:
+      path: "/liangxin/us"
+      headers:
+        Host: "lxy-us1.7770008.xyz"
+  - name: "xixixi 17"
+    type: "vless"
+    server: "cfyes.777078.xyz"
+    port: 443
+    uuid: "708d484f-a8b4-4e86-a83b-637e4d41ed50"
+    udp: true
+    tls: true
+    servername: "lxy-gb1.7770008.xyz"
+    client-fingerprint: "safari"
+    network: "ws"
+    ws-opts:
+      path: "/liangxin/gb1"
+      headers:
+        Host: "lxy-gb1.7770008.xyz"
+  - name: "xixixi 18"
+    type: "vless"
+    server: "cfyes.777078.xyz"
+    port: 443
+    uuid: "708d484f-a8b4-4e86-a83b-637e4d41ed50"
+    udp: true
+    tls: true
+    servername: "lxy-gb1.7770008.xyz"
+    client-fingerprint: "safari"
+    network: "ws"
+    ws-opts:
+      path: "/liangxin/gb1"
+      headers:
+        Host: "lxy-gb1.7770008.xyz"
+proxy-groups:
+  - name: "节点选择"
+    type: "select"
+    proxies:
+      - "xixixi 01"
+      - "xixixi 02"
+      - "xixixi 03"
+      - "xixixi 04"
+      - "xixixi 05"
+      - "xixixi 06"
+      - "xixixi 07"
+      - "xixixi 08"
+      - "xixixi 09"
+      - "xixixi 10"
+      - "xixixi 11"
+      - "xixixi 12"
+      - "xixixi 13"
+      - "xixixi 14"
+      - "xixixi 15"
+      - "xixixi 16"
+      - "xixixi 17"
+      - "xixixi 18"
+      - "DIRECT"
+rules:
+  - "MATCH,节点选择"
