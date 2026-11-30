@@ -3,7 +3,7 @@ allow-lan: false
 mode: "rule"
 log-level: "info"
 proxies:
-  - name: "xixixi 01"
+  - name: "剩余流量：1024 GB"
     type: "vless"
     server: "aws-link42.777238.xyz"
     port: 443
@@ -16,7 +16,7 @@ proxies:
     reality-opts:
       public-key: "RZ2Is8CeMm3vkPaQRFvxnJY3s7Mw4sLDuECjMBM3xi0"
       short-id: "da3e6ca8"
-  - name: "xixixi 02"
+  - name: "套餐到期：2027-11-30"
     type: "vless"
     server: "aws-link42.777238.xyz"
     port: 443
@@ -29,7 +29,7 @@ proxies:
     reality-opts:
       public-key: "RZ2Is8CeMm3vkPaQRFvxnJY3s7Mw4sLDuECjMBM3xi0"
       short-id: "da3e6ca8"
-  - name: "xixixi 03"
+  - name: "🇭🇰香港高速01|BGP|CMCU"
     type: "vless"
     server: "aws-link42.777238.xyz"
     port: 443
@@ -42,7 +42,7 @@ proxies:
     reality-opts:
       public-key: "RZ2Is8CeMm3vkPaQRFvxnJY3s7Mw4sLDuECjMBM3xi0"
       short-id: "da3e6ca8"
-  - name: "xixixi 04"
+  - name: "🇭🇰香港高速02|BGP|CMCU"
     type: "vless"
     server: "aws-link42.777238.xyz"
     port: 443
@@ -55,7 +55,7 @@ proxies:
     reality-opts:
       public-key: "RZ2Is8CeMm3vkPaQRFvxnJY3s7Mw4sLDuECjMBM3xi0"
       short-id: "da3e6ca8"
-  - name: "xixixi 05"
+  - name: "🇭🇰香港高速03|BGP|CMCU"
     type: "vless"
     server: "aws-link44.777238.xyz"
     port: 443
@@ -68,7 +68,7 @@ proxies:
     reality-opts:
       public-key: "dNCF6GG0IhIPSkAAi242CbwYhhcU0myUbUtthPF7T3w"
       short-id: "74cd35ed"
-  - name: "xixixi 06"
+  - name: "🇭🇰香港高速04|BGP|CMCU"
     type: "vless"
     server: "aws-link44.777238.xyz"
     port: 443
@@ -81,7 +81,7 @@ proxies:
     reality-opts:
       public-key: "dNCF6GG0IhIPSkAAi242CbwYhhcU0myUbUtthPF7T3w"
       short-id: "74cd35ed"
-  - name: "xixixi 07"
+  - name: "🇸🇬新加坡高速01|BGP|CTCUCM"
     type: "vless"
     server: "aws-link46.777238.xyz"
     port: 443
@@ -94,7 +94,7 @@ proxies:
     reality-opts:
       public-key: "GOW4AJ0lQWv0pYrr7n-9-41kqRIFLeTqIH4nZnDxFhk"
       short-id: "1a5efc71"
-  - name: "xixixi 08"
+  - name: "🇸🇬新加坡高速02|BGP|CTCUCM"
     type: "vless"
     server: "aws-link46.777238.xyz"
     port: 443
@@ -107,7 +107,7 @@ proxies:
     reality-opts:
       public-key: "GOW4AJ0lQWv0pYrr7n-9-41kqRIFLeTqIH4nZnDxFhk"
       short-id: "1a5efc71"
-  - name: "xixixi 09"
+  - name: "🇸🇬新加坡高速03|BGP|CTCU"
     type: "vless"
     server: "cfyes.7770008.xyz"
     port: 443
@@ -121,7 +121,7 @@ proxies:
       path: "/liangxin/sg1"
       headers:
         Host: "lxy-sg1.7770008.xyz"
-  - name: "xixixi 10"
+  - name: "🇸🇬新加坡高速04|BGP|CTCU"
     type: "vless"
     server: "cfyes.7770008.xyz"
     port: 443
@@ -135,7 +135,7 @@ proxies:
       path: "/liangxin/sg1"
       headers:
         Host: "lxy-sg1.7770008.xyz"
-  - name: "xixixi 11"
+  - name: "🇯🇵日本高速01|BGP|CUCM"
     type: "vless"
     server: "aws-link52.777238.xyz"
     port: 443
@@ -148,7 +148,7 @@ proxies:
     reality-opts:
       public-key: "TWF7tXVtzcLZ64cs6T7Su4w9Y4aFqVdS9uO85Ik0iFY"
       short-id: "3809b038"
-  - name: "xixixi 12"
+  - name: "🇯🇵日本高速02|BGP|CUCM"
     type: "vless"
     server: "aws-link52.777238.xyz"
     port: 443
@@ -161,7 +161,7 @@ proxies:
     reality-opts:
       public-key: "TWF7tXVtzcLZ64cs6T7Su4w9Y4aFqVdS9uO85Ik0iFY"
       short-id: "3809b038"
-  - name: "xixixi 13"
+  - name: "🇯🇵日本高速03|BGP|CUCM"
     type: "vless"
     server: "aws-link54.777238.xyz"
     port: 443
@@ -174,7 +174,7 @@ proxies:
     reality-opts:
       public-key: "LIgzxcOF88Tx4UzXmo0b4ZofpzphO92AXe3OJDOCJlk"
       short-id: "0beaf771"
-  - name: "xixixi 14"
+  - name: "🇯🇵日本高速04|BGP|CUCM"
     type: "vless"
     server: "aws-link54.777238.xyz"
     port: 443
@@ -187,7 +187,7 @@ proxies:
     reality-opts:
       public-key: "LIgzxcOF88Tx4UzXmo0b4ZofpzphO92AXe3OJDOCJlk"
       short-id: "0beaf771"
-  - name: "xixixi 15"
+  - name: "🇺🇸美国高速01|CTCU|0.1x"
     type: "vless"
     server: "cfyes.777078.xyz"
     port: 443
@@ -201,7 +201,7 @@ proxies:
       path: "/liangxin/us"
       headers:
         Host: "lxy-us1.7770008.xyz"
-  - name: "xixixi 16"
+  - name: "🇺🇸美国高速02|CTCU|0.1x"
     type: "vless"
     server: "cfyes.777078.xyz"
     port: 443
@@ -215,7 +215,7 @@ proxies:
       path: "/liangxin/us"
       headers:
         Host: "lxy-us1.7770008.xyz"
-  - name: "xixixi 17"
+  - name: "🇬🇧英国伦敦01|CTCU|0.1x"
     type: "vless"
     server: "cfyes.777078.xyz"
     port: 443
@@ -229,7 +229,7 @@ proxies:
       path: "/liangxin/gb1"
       headers:
         Host: "lxy-gb1.7770008.xyz"
-  - name: "xixixi 18"
+  - name: "🇬🇧英国伦敦02|CTCU|0.1x"
     type: "vless"
     server: "cfyes.777078.xyz"
     port: 443
@@ -243,28 +243,42 @@ proxies:
       path: "/liangxin/gb1"
       headers:
         Host: "lxy-gb1.7770008.xyz"
+  - name: "🇨🇳台湾高速01|BGP|流媒体"
+    type: "vless"
+    server: "aws-link62.lxyun.xyz"
+    port: 443
+    uuid: "708d484f-a8b4-4e86-a83b-637e4d41ed50"
+    udp: true
+    tls: true
+    servername: "download-porter.hoyoverse.com"
+    client-fingerprint: "safari"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "BbGC1BZ5U8aNMklg5wKBTwgPdLSWZjBYb1KL3HWsCA0"
+      short-id: "e5e319f4"
 proxy-groups:
   - name: "节点选择"
     type: "select"
     proxies:
-      - "xixixi 01"
-      - "xixixi 02"
-      - "xixixi 03"
-      - "xixixi 04"
-      - "xixixi 05"
-      - "xixixi 06"
-      - "xixixi 07"
-      - "xixixi 08"
-      - "xixixi 09"
-      - "xixixi 10"
-      - "xixixi 11"
-      - "xixixi 12"
-      - "xixixi 13"
-      - "xixixi 14"
-      - "xixixi 15"
-      - "xixixi 16"
-      - "xixixi 17"
-      - "xixixi 18"
+      - "剩余流量：1024 GB"
+      - "套餐到期：2027-11-30"
+      - "🇭🇰香港高速01|BGP|CMCU"
+      - "🇭🇰香港高速02|BGP|CMCU"
+      - "🇭🇰香港高速03|BGP|CMCU"
+      - "🇭🇰香港高速04|BGP|CMCU"
+      - "🇸🇬新加坡高速01|BGP|CTCUCM"
+      - "🇸🇬新加坡高速02|BGP|CTCUCM"
+      - "🇸🇬新加坡高速03|BGP|CTCU"
+      - "🇸🇬新加坡高速04|BGP|CTCU"
+      - "🇯🇵日本高速01|BGP|CUCM"
+      - "🇯🇵日本高速02|BGP|CUCM"
+      - "🇯🇵日本高速03|BGP|CUCM"
+      - "🇯🇵日本高速04|BGP|CUCM"
+      - "🇺🇸美国高速01|CTCU|0.1x"
+      - "🇺🇸美国高速02|CTCU|0.1x"
+      - "🇬🇧英国伦敦01|CTCU|0.1x"
+      - "🇬🇧英国伦敦02|CTCU|0.1x"
+      - "🇨🇳台湾高速01|BGP|流媒体"
       - "DIRECT"
 rules:
   - "MATCH,节点选择"
